@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disease-spread"
+version = "0.1.0"
+description = "Desktopowa symulacja rozprzestrzeniania się chorób w populacji"
+requires-python = ">=3.10"
+dependencies = [
+    "mesa>=3.5",
+    "networkx>=3.6",
+]
+
+[tool.setuptools.packages.find]
+include = ["simulation*", "ui*"]
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[project.scripts]
+# After `pip install -e .` you can launch the app with just `disease-spread`
+disease-spread = "main:main"
+disease-spread-headless = "simulation.headless:main"
+
+# ---------------------------------------------------------------------------
+# Tool configuration
+# ---------------------------------------------------------------------------
+
+[tool.black]
+line-length = 100
+target-version = ["py310", "py311", "py312"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+exclude = ["tests/"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short"

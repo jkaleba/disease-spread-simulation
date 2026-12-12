@@ -1,0 +1,18 @@
+{
+  "name": "Wariant Zmutowany",
+  "description": "Wysoce zakaźny wariant (profil Delta, R0=5.1) pojawia się w regionach o słabej sanitacji. Tropikalne i subtropikalne obszary stają się głównymi ogniskami. W odróżnieniu od poprzedniej wersji scenariusz faktycznie podmienia patogen, a nie tylko parametry regionów.",
+  "disease": "covid19_delta",
+  "seed_events": [{ "region": "China", "event": "pandemic" }, { "region": "Southeast Asia", "event": "epidemic" }],
+  "region_overrides": {
+    "Sub-Saharan Africa": { "climate": 0.28, "stability": 0.38, "population_m": 1400 },
+    "North Africa":       { "climate": 0.22, "stability": 0.40 },
+    "Middle East":        { "climate": 0.22, "stability": 0.34, "economy": 0.56 },
+    "South Asia":         { "climate": 0.40, "stability": 0.48 },
+    "Southeast Asia":     { "climate": 0.45, "stability": 0.52 },
+    "Latin America":      { "climate": 0.52, "stability": 0.50 },
+    "USA":                { "climate": 0.70, "economy": 0.90 },
+    "Western Europe":     { "climate": 0.66, "economy": 0.91 },
+    "China":              { "climate": 0.50, "economy": 0.82 },
+    "Oceania":            { "climate": 0.58, "stability": 0.80 }
+  }
+}

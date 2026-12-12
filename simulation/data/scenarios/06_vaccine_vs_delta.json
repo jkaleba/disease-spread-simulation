@@ -1,0 +1,25 @@
+{
+  "name": "Szczepienia kontra Delta",
+  "description": "Wariant Delta (R0=5.1) kontra agresywna kampania szczepień od dnia 0. Test progu odporności zbiorowej: przy wyższym R0 próg HIT = 1-1/R0 jest wyższy (~80%), więc same szczepienia mogą nie wystarczyć bez NPI. Porównaj attack_rate z F4 (Powszechne Szczepienia na oryginalnym COVID).",
+  "disease": "covid19_delta",
+  "vaccine_available_day": 0,
+  "vaccine_efficacy": 0.90,
+  "seed_events": [{ "region": "China", "event": "pandemic" }, { "region": "Southeast Asia", "event": "epidemic" }],
+  "region_overrides": {
+    "USA":              { "economy": 0.90, "stability": 0.88, "vaccination_rate": 0.012 },
+    "Canada":           { "economy": 0.90, "stability": 0.90, "vaccination_rate": 0.012 },
+    "Western Europe":   { "economy": 0.91, "stability": 0.90, "vaccination_rate": 0.012 },
+    "Eastern Europe":   { "economy": 0.82, "stability": 0.80, "vaccination_rate": 0.009 },
+    "Russia":           { "economy": 0.75, "stability": 0.68, "vaccination_rate": 0.007 },
+    "China":            { "economy": 0.85, "stability": 0.80, "vaccination_rate": 0.011 },
+    "Japan Korea":      { "economy": 0.92, "stability": 0.90, "vaccination_rate": 0.012 },
+    "Southeast Asia":   { "economy": 0.78, "stability": 0.76, "vaccination_rate": 0.007 },
+    "Latin America":    { "economy": 0.74, "stability": 0.71, "vaccination_rate": 0.006 },
+    "North Africa":     { "economy": 0.66, "stability": 0.64, "vaccination_rate": 0.005 },
+    "Sub-Saharan Africa": { "economy": 0.56, "stability": 0.56, "vaccination_rate": 0.003 },
+    "Middle East":      { "economy": 0.78, "stability": 0.66, "vaccination_rate": 0.006 },
+    "Central Asia":     { "economy": 0.66, "stability": 0.63, "vaccination_rate": 0.005 },
+    "South Asia":       { "economy": 0.70, "stability": 0.68, "vaccination_rate": 0.005 },
+    "Oceania":          { "economy": 0.90, "stability": 0.92, "vaccination_rate": 0.012 }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Współczesna Pandemia",
+  "description": "Punkt startowy oparty na danych ~2020. Pełna mechanika: spontaniczna zmiana zachowań i (od dnia 330) szczepienia są aktywne, ale tempo wyszczepień jest zerowe (brak kampanii). Scenariusz odniesienia.",
+  "disease": "covid19",
+  "seed_events": [{ "region": "China", "event": "pandemic" }, { "region": "Southeast Asia", "event": "epidemic" }],
+  "region_overrides": {}
+}

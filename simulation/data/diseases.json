@@ -1,0 +1,73 @@
+{
+  "_comment": "Disease parameter profiles. Sources: WHO, published literature. base_cfr = case-fatality rate in a well-resourced region (economy~0.9); actual CFR is scaled in poor regions.",
+
+  "covid19": {
+    "display_name": "COVID-19 (wariant pierwotny)",
+    "immunity_days": 240,
+    "vaccine_immunity_days": 180,
+    "seasonality": 0.35,
+    "r0": 2.9,
+    "incubation_days": 5.1,
+    "infectious_days": 8.0,
+    "base_cfr": 0.0085,
+    "vaccine_available_day": 330,
+    "vaccine_efficacy": 0.85,
+    "description": "SARS-CoV-2, wersja z 2020 r. Umiarkowanie zakazna, CFR 0.5-1.5%."
+  },
+
+  "covid19_delta": {
+    "display_name": "COVID-19 (wariant Delta)",
+    "immunity_days": 200,
+    "vaccine_immunity_days": 150,
+    "seasonality": 0.35,
+    "r0": 5.1,
+    "incubation_days": 4.0,
+    "infectious_days": 8.0,
+    "base_cfr": 0.012,
+    "vaccine_available_day": 320,
+    "vaccine_efficacy": 0.80,
+    "description": "Wariant Delta (2021) – prawie 2x bardziej zakazny niz oryginał."
+  },
+
+  "influenza": {
+    "display_name": "Grypa (H1N1 2009)",
+    "immunity_days": 365,
+    "vaccine_immunity_days": 240,
+    "seasonality": 0.45,
+    "r0": 1.5,
+    "incubation_days": 2.0,
+    "infectious_days": 5.0,
+    "base_cfr": 0.0002,
+    "vaccine_available_day": 120,
+    "vaccine_efficacy": 0.60,
+    "description": "Pandemia grypy swinskiej 2009. Niska smiertelnosc, szybkie przenoszenie."
+  },
+
+  "ebola": {
+    "display_name": "Ebola (EVD, Afryka Zach.)",
+    "immunity_days": 3650,
+    "vaccine_immunity_days": 0,
+    "seasonality": 0.0,
+    "r0": 1.9,
+    "incubation_days": 8.0,
+    "infectious_days": 10.0,
+    "base_cfr": 0.50,
+    "vaccine_available_day": 99999,
+    "vaccine_efficacy": 0.0,
+    "description": "Wirus Ebola (epidemia 2014). Bardzo wysoka CFR, ograniczone przenoszenie."
+  },
+
+  "measles": {
+    "display_name": "Odra",
+    "immunity_days": 36500,
+    "vaccine_immunity_days": 36500,
+    "seasonality": 0.15,
+    "r0": 14.0,
+    "incubation_days": 12.0,
+    "infectious_days": 8.0,
+    "base_cfr": 0.002,
+    "vaccine_available_day": 0,
+    "vaccine_efficacy": 0.97,
+    "description": "Odra – jeden z najbardziej zakaznych patogenow. Wysoka zakaznosc, niska CFR przy dobrej opiece."
+  }
+}

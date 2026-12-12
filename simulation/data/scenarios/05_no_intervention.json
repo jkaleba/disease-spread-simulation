@@ -1,0 +1,9 @@
+{
+  "name": "Bez Interwencji",
+  "description": "Scenariusz kontrolny: brak szczepień i wyłączona spontaniczna zmiana zachowań (behaviour_response=false). Pokazuje nieskrępowaną krzywą epidemii. Oczekiwane: najwcześniejszy i najwyższy szczyt, najwyższy attack rate, najwyższa śmiertelność.",
+  "disease": "covid19",
+  "behaviour_response": false,
+  "vaccine_available_day": 99999,
+  "seed_events": [{ "region": "China", "event": "pandemic" }, { "region": "Southeast Asia", "event": "epidemic" }],
+  "region_overrides": {}
+}

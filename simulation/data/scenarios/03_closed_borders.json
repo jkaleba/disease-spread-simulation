@@ -1,0 +1,23 @@
+{
+  "name": "Globalny Lockdown",
+  "description": "Rządy wprowadzają surowe restrykcje graniczne. Niskie border_openness ogranicza ruch między regionami; spontaniczna zmiana zachowań nadal tłumi transmisję wewnątrz regionów. Oczekiwane: niższy średni przepływ, ale epidemia i tak rozwija się lokalnie.",
+  "disease": "covid19",
+  "seed_events": [{ "region": "China", "event": "pandemic" }, { "region": "Southeast Asia", "event": "epidemic" }],
+  "region_overrides": {
+    "USA":              { "border_openness": 0.18, "economy": 0.84 },
+    "Canada":           { "border_openness": 0.22 },
+    "Western Europe":   { "border_openness": 0.20, "economy": 0.85 },
+    "Eastern Europe":   { "border_openness": 0.15 },
+    "Russia":           { "border_openness": 0.10 },
+    "China":            { "border_openness": 0.12, "economy": 0.80 },
+    "Japan Korea":      { "border_openness": 0.14 },
+    "Middle East":      { "border_openness": 0.12 },
+    "North Africa":     { "border_openness": 0.30 },
+    "Sub-Saharan Africa": { "border_openness": 0.42 },
+    "South Asia":       { "border_openness": 0.28 },
+    "Southeast Asia":   { "border_openness": 0.32 },
+    "Latin America":    { "border_openness": 0.30 },
+    "Central Asia":     { "border_openness": 0.25 },
+    "Oceania":          { "border_openness": 0.18 }
+  }
+}

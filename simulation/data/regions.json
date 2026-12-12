@@ -1,0 +1,183 @@
+{
+  "_comment": "lon/lat = geographic centre. x/y computed at runtime from lon/lat — do not edit.",
+
+  "USA": {
+    "name": "USA",
+    "lon": -98.0, "lat": 38.0,
+    "x": 0, "y": 0,
+    "population_m": 335,
+    "economy": 0.91, "climate": 0.68, "stability": 0.83,
+    "color": "#52b788",
+    "neighbors": ["Canada", "Latin America", "Western Europe", "Japan Korea"],
+    "border_openness": 0.82, "youth_ratio": 0.37,
+    "carrying_capacity_m": 500, "gini": 0.41
+  },
+
+  "Canada": {
+    "name": "Kanada",
+    "lon": -95.0, "lat": 62.0,
+    "x": 0, "y": 0,
+    "population_m": 38,
+    "economy": 0.87, "climate": 0.54, "stability": 0.91,
+    "color": "#a8dadc",
+    "neighbors": ["USA", "Western Europe", "Russia"],
+    "border_openness": 0.90, "youth_ratio": 0.38,
+    "carrying_capacity_m": 200, "gini": 0.33
+  },
+
+  "Latin America": {
+    "name": "Ameryka Łacińska",
+    "lon": -58.0, "lat": -12.0,
+    "x": 0, "y": 0,
+    "population_m": 665,
+    "economy": 0.60, "climate": 0.76, "stability": 0.58,
+    "color": "#f4a261",
+    "neighbors": ["USA", "Western Europe", "Sub-Saharan Africa"],
+    "border_openness": 1.0, "youth_ratio": 0.55,
+    "carrying_capacity_m": 900, "gini": 0.51
+  },
+
+  "Western Europe": {
+    "name": "Europa Zachodnia",
+    "lon": 5.0, "lat": 49.0,
+    "x": 0, "y": 0,
+    "population_m": 400,
+    "economy": 0.91, "climate": 0.65, "stability": 0.88,
+    "color": "#8ecae6",
+    "neighbors": ["USA", "Canada", "Eastern Europe", "North Africa", "Middle East"],
+    "border_openness": 1.0, "youth_ratio": 0.31,
+    "carrying_capacity_m": 380, "gini": 0.30
+  },
+
+  "Eastern Europe": {
+    "name": "Europa Wschodnia",
+    "lon": 28.0, "lat": 50.0,
+    "x": 0, "y": 0,
+    "population_m": 180,
+    "economy": 0.72, "climate": 0.60, "stability": 0.66,
+    "color": "#4361ee",
+    "neighbors": ["Western Europe", "Russia", "Middle East", "Central Asia"],
+    "border_openness": 0.92, "youth_ratio": 0.33,
+    "carrying_capacity_m": 210, "gini": 0.34
+  },
+
+  "Russia": {
+    "name": "Rosja",
+    "lon": 60.0, "lat": 61.0,
+    "x": 0, "y": 0,
+    "population_m": 145,
+    "economy": 0.62, "climate": 0.42, "stability": 0.50,
+    "color": "#9b5de5",
+    "neighbors": ["Eastern Europe", "Central Asia", "China", "Canada"],
+    "border_openness": 0.55, "youth_ratio": 0.36,
+    "carrying_capacity_m": 400, "gini": 0.40
+  },
+
+  "North Africa": {
+    "name": "Afryka Północna",
+    "lon": 15.0, "lat": 26.0,
+    "x": 0, "y": 0,
+    "population_m": 250,
+    "economy": 0.52, "climate": 0.42, "stability": 0.50,
+    "color": "#f9c74f",
+    "neighbors": ["Western Europe", "Middle East", "Sub-Saharan Africa"],
+    "border_openness": 0.88, "youth_ratio": 0.56,
+    "carrying_capacity_m": 300, "gini": 0.43
+  },
+
+  "Sub-Saharan Africa": {
+    "name": "Afryka Subsaharyjska",
+    "lon": 22.0, "lat": -5.0,
+    "x": 0, "y": 0,
+    "population_m": 1100,
+    "economy": 0.40, "climate": 0.57, "stability": 0.44,
+    "color": "#ffb703",
+    "neighbors": ["North Africa", "Middle East", "South Asia", "Western Europe", "Latin America"],
+    "border_openness": 1.0, "youth_ratio": 0.66,
+    "carrying_capacity_m": 1400, "gini": 0.48
+  },
+
+  "Middle East": {
+    "name": "Bliski Wschód",
+    "lon": 43.0, "lat": 27.0,
+    "x": 0, "y": 0,
+    "population_m": 380,
+    "economy": 0.67, "climate": 0.46, "stability": 0.45,
+    "color": "#fb8500",
+    "neighbors": ["Western Europe", "Eastern Europe", "North Africa", "Sub-Saharan Africa", "South Asia", "Central Asia"],
+    "border_openness": 0.72, "youth_ratio": 0.52,
+    "carrying_capacity_m": 320, "gini": 0.42
+  },
+
+  "Central Asia": {
+    "name": "Azja Centralna",
+    "lon": 63.0, "lat": 43.0,
+    "x": 0, "y": 0,
+    "population_m": 75,
+    "economy": 0.55, "climate": 0.48, "stability": 0.52,
+    "color": "#c9a96e",
+    "neighbors": ["Russia", "Eastern Europe", "Middle East", "South Asia", "China"],
+    "border_openness": 0.75, "youth_ratio": 0.48,
+    "carrying_capacity_m": 200, "gini": 0.36
+  },
+
+  "South Asia": {
+    "name": "Azja Południowa",
+    "lon": 80.0, "lat": 22.0,
+    "x": 0, "y": 0,
+    "population_m": 1990,
+    "economy": 0.56, "climate": 0.66, "stability": 0.57,
+    "color": "#e76f51",
+    "neighbors": ["Middle East", "Central Asia", "Southeast Asia", "China", "Sub-Saharan Africa"],
+    "border_openness": 0.85, "youth_ratio": 0.58,
+    "carrying_capacity_m": 1700, "gini": 0.36
+  },
+
+  "Southeast Asia": {
+    "name": "Azja Płd.-Wsch.",
+    "lon": 112.0, "lat": 8.0,
+    "x": 0, "y": 0,
+    "population_m": 680,
+    "economy": 0.64, "climate": 0.70, "stability": 0.63,
+    "color": "#80b918",
+    "neighbors": ["South Asia", "China", "Oceania"],
+    "border_openness": 0.95, "youth_ratio": 0.52,
+    "carrying_capacity_m": 800, "gini": 0.38
+  },
+
+  "China": {
+    "name": "Chiny",
+    "lon": 104.0, "lat": 35.0,
+    "x": 0, "y": 0,
+    "population_m": 1420,
+    "economy": 0.77, "climate": 0.58, "stability": 0.68,
+    "color": "#90be6d",
+    "neighbors": ["Russia", "Central Asia", "South Asia", "Southeast Asia", "Japan Korea"],
+    "border_openness": 0.60, "youth_ratio": 0.38,
+    "carrying_capacity_m": 1200, "gini": 0.45
+  },
+
+  "Japan Korea": {
+    "name": "Japonia i Korea",
+    "lon": 132.0, "lat": 36.0,
+    "x": 0, "y": 0,
+    "population_m": 180,
+    "economy": 0.88, "climate": 0.64, "stability": 0.87,
+    "color": "#ff6b6b",
+    "neighbors": ["China", "USA", "Oceania", "Russia"],
+    "border_openness": 0.65, "youth_ratio": 0.28,
+    "carrying_capacity_m": 160, "gini": 0.33
+  },
+
+  "Oceania": {
+    "name": "Oceania",
+    "lon": 134.0, "lat": -26.0,
+    "x": 0, "y": 0,
+    "population_m": 46,
+    "economy": 0.81, "climate": 0.78, "stability": 0.89,
+    "color": "#bde0fe",
+    "neighbors": ["Southeast Asia", "Japan Korea", "USA"],
+    "border_openness": 0.88, "youth_ratio": 0.36,
+    "carrying_capacity_m": 200, "gini": 0.34
+  }
+}

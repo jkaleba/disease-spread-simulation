@@ -1,0 +1,6 @@
+# Development & tooling dependencies
+black>=24.0          # code formatter
+mypy>=1.9            # static type checker
+pytest>=8.0          # test runner
+pytest-cov>=5.0      # coverage reports
+ruff>=0.4            # fast linter
